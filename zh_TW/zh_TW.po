@@ -2361,7 +2361,7 @@ msgstr "清除紀錄？"
 #: pebble/apps/normal/system/notifications.c:714
 #, c-format
 msgid "%s (%u)"
-msgstr "%s (%u則)"
+msgstr "%s (x%u)"
 
 #: pebble/apps/normal/system/notifications.c:753
 #: pebble/apps/normal/system/notifications.c:760
@@ -3965,7 +3965,7 @@ msgstr "明天"
 #: pebble/apps/normal/system/weather/weather_app_layout.c:1242
 #: pebble/apps/normal/system/weather/weather_app_layout.c:1367
 msgid "UV INDEX"
-msgstr "紫外線指數"
+msgstr "紫外線"
 
 #. / Zone 1 HR Label
 #: pebble/apps/normal/system/workout/active.c:98

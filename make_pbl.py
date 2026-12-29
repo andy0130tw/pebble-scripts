@@ -31,5 +31,5 @@ for res in ress:
 for _ in range(RES_SLOT_NUM - len(ress)):
     pack.add_resource(b'')
 
-with open('cubic-shstw-beta3f-20261120.pbl', 'wb') as out:
+with open('cubic-shstw-beta4-20261230.pbl', 'wb') as out:
     pack.serialize(out)
