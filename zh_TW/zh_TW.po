@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-20 18:14+0800\n"
+"PO-Revision-Date: 2026-12-30 00:56+0800\n"
 "Last-Translator: Andy Pan <qbane@qbane-mba.local>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@lists.slat.org>\n"
-"Language: en_TW\n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -556,22 +556,28 @@ msgid ""
 "\n"
 "Open app?"
 msgstr ""
+"%s%.*s 沒有回應。\n"
+"\n"
+"開啟應用程式？"
 
 #: pebble/apps/common/popups/crashed_ui.c:144
 msgid ""
 "A bug report has been captured. Please finish uploading the bug report using "
 "the Pebble phone app."
 msgstr ""
+"已經擷取到一個問題回報。請使用 Pebble 手機應用程式完成報告上傳。"
 
 #: pebble/apps/common/popups/health_tracking_ui.c:68
 msgid ""
 "This feature requires Pebble Health to work. Enable Health in the Pebble "
 "mobile app to continue."
 msgstr ""
+"這個功能需要啟用 Pebble Health 才能運作。請在 Pebble 手機應用程式中啟用健康功"
+"能。"
 
 #: pebble/apps/common/popups/mic_banner.c:120
 msgid "Listening..."
-msgstr ""
+msgstr "正在聆聽..."
 
 #: pebble/apps/common/popups/notifications/notification_window.c:985
 msgid "Snoozed"
@@ -592,23 +598,23 @@ msgstr "忽略 %s 通知"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
-msgstr ""
+msgstr "靜音 1 小時"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
-msgstr ""
+msgstr "靜音一整天"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
-msgstr ""
+msgstr "總是靜音"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
-msgstr ""
+msgstr "週末靜音"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
-msgstr ""
+msgstr "週間靜音"
 
 #: pebble/apps/common/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
@@ -641,28 +647,28 @@ msgstr "已拒接"
 #: pebble/apps/common/popups/switch_worker_ui.c:94
 #, c-format
 msgid "Run %s instead of %s as the background app?"
-msgstr ""
+msgstr "將 %s 設為背景應用程式，取代原先的 %s？"
 
 #: pebble/apps/common/popups/wakeup_ui.c:52
 msgid "While your Pebble was off wakeup events occurred for:\n"
-msgstr ""
+msgstr "在您的 Pebble 關機時接收到以下喚醒事件：\n"
 
 #: pebble/apps/common/process_management/app_manager.c:542
 #, c-format
 msgid "%.*s is not responding"
-msgstr ""
+msgstr "%.*s 沒有回應"
 
 #: pebble/apps/common/process_management/process_manager.c:258
 msgid "This app requires a newer version of the Pebble firmware."
-msgstr ""
+msgstr "這個 app 需要較新版本的 Pebble 韌體。"
 
 #: pebble/apps/common/process_management/process_manager.c:384
 msgid "This app needs hardware this watch does not have."
-msgstr ""
+msgstr "這個 app 需要的硬體在這隻手錶沒有。"
 
 #: pebble/apps/common/process_management/process_manager.c:430
 msgid "This app uses RockyJS which is no longer supported."
-msgstr ""
+msgstr "這個 app 使用的 RockyJS 已經不再支援。"
 
 #: pebble/apps/common/services/activity/activity_insights.c:177
 msgid ""
@@ -776,41 +782,41 @@ msgstr "移除"
 #: pebble/apps/common/services/activity/activity_insights.c:603
 #: pebble/apps/common/services/activity/activity_insights.c:609
 msgid "BELOW AVG"
-msgstr ""
+msgstr "低於平均"
 
 #: pebble/apps/common/services/activity/activity_insights.c:603
 #: pebble/apps/common/services/activity/activity_insights.c:609
 msgid "Below avg"
-msgstr ""
+msgstr "低於平均"
 
 #: pebble/apps/common/services/activity/activity_insights.c:615
 msgid "ON AVG"
-msgstr ""
+msgstr "平均上下"
 
 #: pebble/apps/common/services/activity/activity_insights.c:615
 msgid "On avg"
-msgstr ""
+msgstr "平均上下"
 
 #: pebble/apps/common/services/activity/activity_insights.c:620
 msgid "ABOVE AVG"
-msgstr ""
+msgstr "高於平均"
 
 #: pebble/apps/common/services/activity/activity_insights.c:620
 msgid "Above avg"
-msgstr ""
+msgstr "高於平均"
 
 #: pebble/apps/common/services/activity/activity_insights.c:900
 msgid "%H:%M"
-msgstr ""
+msgstr "%H:%M"
 
 #: pebble/apps/common/services/activity/activity_insights.c:901
 msgid "%l:%M%p"
-msgstr ""
+msgstr "%l:%M%p"
 
 #: pebble/apps/common/services/activity/activity_insights.c:925
 #, c-format
 msgid "%uH %uM Sleep"
-msgstr ""
+msgstr "睡了 %u 時 %u 分"
 
 #: pebble/apps/common/services/activity/activity_insights.c:956
 msgid "New day, new you! An early night gets you back on track 💪"
@@ -838,25 +844,25 @@ msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1003
 msgid "Nap Time"
-msgstr ""
+msgstr "小睡時間"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1012
 #, c-format
 msgid "%s of sleep"
-msgstr ""
+msgstr "睡了 %s"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1018
 msgid "YOU NAPPED"
-msgstr ""
+msgstr "您小睡了"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1018
 msgid "Of napping"
-msgstr ""
+msgstr "小睡"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1026
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1047
 msgid "I need more"
@@ -879,7 +885,7 @@ msgstr "關閉"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1332
 msgid "Open Pin"
-msgstr ""
+msgstr "開啟圖釘"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1418
 #, c-format
@@ -1320,7 +1326,7 @@ msgstr "健身"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1920
 msgid "Avg Pace"
-msgstr ""
+msgstr "平均速度"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1936
 msgid "Distance"
@@ -1332,11 +1338,11 @@ msgstr "步數"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1962
 msgid "Active Calories"
-msgstr ""
+msgstr "消耗卡路里"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1975
 msgid "Avg HR"
-msgstr ""
+msgstr "平均心率"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1984
 #: pebble/apps/normal/system/health/hr_detail_card.c:91
@@ -1356,17 +1362,17 @@ msgstr "表現"
 #: pebble/apps/common/services/activity/health_util.c:30
 #, c-format
 msgid "%dH"
-msgstr ""
+msgstr "%d時"
 
 #: pebble/apps/common/services/activity/health_util.c:36
 #, c-format
 msgid "%dM"
-msgstr ""
+msgstr "%d分"
 
 #: pebble/apps/common/services/activity/health_util.c:59
 #, c-format
 msgid "%d:%d"
-msgstr ""
+msgstr "%d:%d"
 
 #. / Step count less than 1000
 #: pebble/apps/common/services/activity/health_util.c:93
@@ -1380,7 +1386,7 @@ msgstr "%d"
 
 #: pebble/apps/common/services/activity/health_util.c:96
 msgid "h"
-msgstr ""
+msgstr "時"
 
 #: pebble/apps/common/services/activity/health_util.c:102
 msgid " "
@@ -1388,12 +1394,12 @@ msgstr ""
 
 #: pebble/apps/common/services/activity/health_util.c:113
 msgid "min"
-msgstr ""
+msgstr "分"
 
 #: pebble/apps/common/services/activity/health_util.c:131
 #, c-format
 msgid "%d.%d"
-msgstr ""
+msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
@@ -1756,10 +1762,12 @@ msgid ""
 "open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
 "System Notifications."
 msgstr ""
+"您的 iPhone 並沒有將通知傳送到這隻手錶上。在您的 iPhone 上開啟"
+"設定 -> 藍牙，按下您的 Pebble 旁邊的 (i)，再開啟「分享系統通知」。"
 
 #: pebble/apps/common/services/notifications/do_not_disturb.c:103
 msgid "Calendar Aware enables Quiet Time automatically during calendar events."
-msgstr ""
+msgstr "「配合行事曆」功能會在行事曆事件期間內自動開啟安靜模式。"
 
 #: pebble/apps/common/services/notifications/do_not_disturb.c:111
 msgid ""
@@ -1943,11 +1951,11 @@ msgstr "最後更新於"
 
 #: pebble/apps/common/services/timeline/weather_layout.c:51
 msgid "Sunrise"
-msgstr ""
+msgstr "日出"
 
 #: pebble/apps/common/services/timeline/weather_layout.c:53
 msgid "Sunset"
-msgstr ""
+msgstr "日落"
 
 #. / Standard vibration pattern option that has a low intensity
 #: pebble/apps/common/services/vibes/vibe_intensity.c:39
@@ -2121,11 +2129,11 @@ msgstr "關"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:169
 msgid "Keep"
-msgstr ""
+msgstr "保留"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:170
 msgid "Auto-delete"
-msgstr ""
+msgstr "自動刪除"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:217
 msgid "New Smart Alarm"
@@ -2212,6 +2220,7 @@ msgid ""
 "Psst! Want smart tips about your activity and sleep? You can enable Insights "
 "in the mobile app."
 msgstr ""
+"嘿！想要收到關於您活動和睡眠的智慧分析嗎？您可以在手機應用程式中啟用「Insights」。"
 
 #: pebble/apps/normal/system/health/health.c:110
 msgid ""
@@ -2224,36 +2233,36 @@ msgstr "健康應用程式需要確保時間同步。請連線到您的手機。
 
 #: pebble/apps/normal/system/health/hr_chart.c:113
 msgid "%k"
-msgstr ""
+msgstr "%k"
 
 #: pebble/apps/normal/system/health/hr_chart.c:114
 msgid "%l%p"
-msgstr ""
+msgstr "%l%p"
 
 #: pebble/apps/normal/system/health/hr_chart.c:114
 msgid "%l"
-msgstr ""
+msgstr "%l"
 
 #. / Range of heart rate readings, e.g. "52–104 BPM"
 #: pebble/apps/normal/system/health/hr_detail_card.c:45
 #, c-format
 msgid "%d–%d BPM"
-msgstr ""
+msgstr "%d–%d BPM"
 
 #. / Heading above a chart of today's heart rate and its lowest to highest reading
 #: pebble/apps/normal/system/health/hr_detail_card.c:104
 msgid "TODAY'S RANGE"
-msgstr ""
+msgstr "今天的心率區間"
 
 #. / Heading above the time spent in each heart rate zone today
 #: pebble/apps/normal/system/health/hr_detail_card.c:116
 msgid "TIME IN ZONES"
-msgstr ""
+msgstr "各區間時間統計"
 
 #: pebble/apps/normal/system/health/hr_summary_card.c:137
 #: pebble/apps/normal/system/workout/active.c:603
 msgid "BPM"
-msgstr ""
+msgstr "BPM"
 
 #. / HRM disabled
 #: pebble/apps/normal/system/health/hr_summary_card.c:182
@@ -2262,19 +2271,19 @@ msgstr "可以在手機應用程式裡啟用心率偵測"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:192
 msgid "Awake"
-msgstr ""
+msgstr "清醒"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:193
 msgid "Light"
-msgstr ""
+msgstr "淺眠"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:194
 msgid "Deep"
-msgstr ""
+msgstr "深眠"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:290
 msgid "SLEEP SESSION"
-msgstr ""
+msgstr "睡眠時段"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:317
 msgid "30 DAY"
@@ -2286,6 +2295,8 @@ msgid ""
 "wear your watch\n"
 "to sleep"
 msgstr ""
+"沒有睡眠資料，\n"
+"請戴著您的手錶睡覺"
 
 #: pebble/apps/normal/system/health/ui.c:35
 #, c-format
@@ -2313,7 +2324,9 @@ msgstr "%i°"
 msgid ""
 "START PLAYBACK\n"
 "ON YOUR PHONE"
-msgstr "在手機上開始播放"
+msgstr ""
+"在手機上\n"
+"開始播放"
 
 #: pebble/apps/normal/system/music.c:1901
 #: pebble/tests/unit/services/test_language_pack.c:76
@@ -2348,7 +2361,7 @@ msgstr "清除紀錄？"
 #: pebble/apps/normal/system/notifications.c:714
 #, c-format
 msgid "%s (%u)"
-msgstr ""
+msgstr "%s (%u則)"
 
 #: pebble/apps/normal/system/notifications.c:753
 #: pebble/apps/normal/system/notifications.c:760
@@ -2393,7 +2406,7 @@ msgstr "在手機應用程式上新增聯絡人"
 
 #: pebble/apps/normal/system/send_text/send_text.c:398
 msgid "Chat"
-msgstr ""
+msgstr "聊天"
 
 #: pebble/apps/normal/system/settings/activity_tracker.c:157
 msgid "No background apps"
@@ -2521,12 +2534,12 @@ msgstr "排程"
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:76
 msgid "DARK MODE"
-msgstr ""
+msgstr "深色模式"
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:76
 #: pebble/apps/normal/system/settings/themes.c:158
 msgid "Dark Mode"
-msgstr ""
+msgstr "深色模式"
 
 #: pebble/apps/normal/system/settings/display.c:97
 #: pebble/apps/normal/system/settings/display.c:773
@@ -2773,7 +2786,7 @@ msgstr "用觸控操作選單"
 
 #: pebble/apps/normal/system/settings/display.c:753
 msgid "Touch Haptics"
-msgstr ""
+msgstr "觸控震動"
 
 #: pebble/apps/normal/system/settings/display.c:778
 msgid "Legacy Apps"
@@ -2797,11 +2810,11 @@ msgstr "英哩"
 
 #: pebble/apps/normal/system/settings/health.c:31
 msgid "Playful"
-msgstr ""
+msgstr "俏皮"
 
 #: pebble/apps/normal/system/settings/health.c:42
 msgid "5 Minutes"
-msgstr ""
+msgstr "5 分鐘"
 
 #. / 10 Minute Notification Window Timeout
 #: pebble/apps/normal/system/settings/health.c:42
@@ -2832,7 +2845,7 @@ msgstr "已停用"
 #: pebble/apps/normal/system/settings/health.c:106
 #: pebble/apps/normal/system/settings/health.c:191
 msgid "Insights Style"
-msgstr ""
+msgstr "分析口吻"
 
 #: pebble/apps/normal/system/settings/health.c:129
 #: pebble/apps/normal/system/settings/health.c:197
@@ -2858,7 +2871,7 @@ msgstr "在活動時追蹤心率"
 
 #: pebble/apps/normal/system/settings/health.c:210
 msgid "SpO2"
-msgstr ""
+msgstr "血氧"
 
 #: pebble/apps/normal/system/settings/notifications.c:63
 msgid "Allow All Notifications"
@@ -2911,7 +2924,7 @@ msgstr "經典"
 #. / Alternative notification design option
 #: pebble/apps/normal/system/settings/notifications.c:209
 msgid "Flat Black"
-msgstr "黑色扁平"
+msgstr "純黑色"
 
 #. / Status bar title for the Notification Design Style settings screen
 #. / String within Settings->Notifications that describes the notification design style
@@ -2947,11 +2960,11 @@ msgstr "大字粗體"
 
 #: pebble/apps/normal/system/settings/notifications.c:272
 msgid "Bigger & Bolder"
-msgstr ""
+msgstr "更大字更粗體"
 
 #: pebble/apps/normal/system/settings/notifications.c:273
 msgid "Huge"
-msgstr ""
+msgstr "巨大"
 
 #. / Status bar title for the Notification Status Bar Style settings screen
 #: pebble/apps/normal/system/settings/notifications.c:295
@@ -2961,29 +2974,29 @@ msgstr "時間樣式"
 #. / Disable notification grouping
 #: pebble/apps/normal/system/settings/notifications.c:306
 msgid "Never"
-msgstr ""
+msgstr "永不"
 
 #. / Group notifications received within one day
 #: pebble/apps/normal/system/settings/notifications.c:308
 msgid "1 Day"
-msgstr ""
+msgstr "1 天"
 
 #. / Group notifications received within one week
 #: pebble/apps/normal/system/settings/notifications.c:310
 msgid "1 Week"
-msgstr ""
+msgstr "1 週"
 
 #. / Group all notifications
 #: pebble/apps/normal/system/settings/notifications.c:312
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #. / Title for the notification sender grouping settings screen
 #. / Notification settings item for grouping notifications by sender
 #: pebble/apps/normal/system/settings/notifications.c:330
 #: pebble/apps/normal/system/settings/notifications.c:389
 msgid "Group by Sender"
-msgstr ""
+msgstr "依傳送者分組"
 
 #. / String within Settings->Notifications that selects the notification status bar style
 #: pebble/apps/normal/system/settings/notifications.c:396
@@ -3203,16 +3216,16 @@ msgstr "動作靈敏度"
 
 #: pebble/apps/normal/system/settings/system.c:496
 msgid "Kraepelin"
-msgstr ""
+msgstr "Kraepelin"
 
 #: pebble/apps/normal/system/settings/system.c:497
 msgid "van Hees"
-msgstr ""
+msgstr "van Hees"
 
 #: pebble/apps/normal/system/settings/system.c:512
 #: pebble/apps/normal/system/settings/system.c:548
 msgid "Sleep Algorithm"
-msgstr ""
+msgstr "睡眠偵測演算法"
 
 #: pebble/apps/normal/system/settings/system.c:534
 msgid "CoreDump now"
@@ -3240,11 +3253,11 @@ msgstr "壓縮設定資料庫"
 
 #: pebble/apps/normal/system/settings/system.c:551
 msgid "HRM Test"
-msgstr ""
+msgstr "心率測試"
 
 #: pebble/apps/normal/system/settings/system.c:554
 msgid "Hands-free Calls"
-msgstr ""
+msgstr "免持通話"
 
 #: pebble/apps/normal/system/settings/system.c:577
 msgid "10 back-button presses"
@@ -3330,7 +3343,7 @@ msgstr "強調顏色"
 
 #: pebble/apps/normal/system/settings/themes.c:161
 msgid "Schedule Time"
-msgstr ""
+msgstr "排程時間"
 
 #. / Title of the Themes Settings submenu in Settings
 #: pebble/apps/normal/system/settings/themes.c:209
@@ -3472,7 +3485,7 @@ msgstr "聲音與震動"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:426
 msgid "Sounds"
-msgstr ""
+msgstr "聲音"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
@@ -3505,12 +3518,16 @@ msgid ""
 "Airplane Mode\n"
 "On"
 msgstr ""
+"飛航模式\n"
+"已開啟"
 
 #: pebble/apps/normal/system/toggle/airplane_mode.c:29
 msgid ""
 "Airplane Mode\n"
 "Off"
 msgstr ""
+"飛航模式\n"
+"已關閉"
 
 #. / The Quick Launch action that toggles Airplane Mode.
 #: pebble/apps/normal/system/toggle/airplane_mode.c:55
@@ -3574,24 +3591,24 @@ msgstr "開關安靜模式"
 
 #: pebble/apps/normal/system/toggle/touch.c:23
 msgid "Turn On Touch?"
-msgstr ""
+msgstr "啟用觸控？"
 
 #: pebble/apps/normal/system/toggle/touch.c:24
 msgid "Turn Off Touch?"
-msgstr ""
+msgstr "停用觸控？"
 
 #: pebble/apps/normal/system/toggle/touch.c:25
 msgid "Touch On"
-msgstr ""
+msgstr "觸控開啟"
 
 #: pebble/apps/normal/system/toggle/touch.c:26
 msgid "Touch Off"
-msgstr ""
+msgstr "觸控關閉"
 
 #. / The Quick Launch action that turns the touchscreen on or off.
 #: pebble/apps/normal/system/toggle/touch.c:52
 msgid "Toggle Touch"
-msgstr ""
+msgstr "開關觸控"
 
 #: pebble/apps/normal/system/watchfaces.c:102
 msgid "Active"
@@ -3603,34 +3620,34 @@ msgstr "錶面"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:154
 msgid "Sunset at --:--"
-msgstr ""
+msgstr "日落時刻 --:--"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:157
 #, c-format
 msgid "Sunset at %s"
-msgstr ""
+msgstr "日落時刻 %s"
 
 #. / When the evening golden hour starts, unknown
 #: pebble/apps/normal/system/weather/expanded_view.c:165
 msgid "Golden hour: --:--"
-msgstr ""
+msgstr "金色時刻：--:--"
 
 #. / When the evening golden hour starts ("Golden hour: 5:41 PM")
 #: pebble/apps/normal/system/weather/expanded_view.c:169
 #, c-format
 msgid "Golden hour: %s"
-msgstr ""
+msgstr "金色時刻：%s"
 
 #. / The feels-like temperature when it is unknown
 #: pebble/apps/normal/system/weather/expanded_view.c:186
 msgid "Feels like --"
-msgstr ""
+msgstr "體感溫度 --"
 
 #. / The feels-like temperature, a label of its own: no full stop
 #: pebble/apps/normal/system/weather/expanded_view.c:191
 #, c-format
 msgid "Feels like %d°"
-msgstr ""
+msgstr "體感溫度 %d"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:219
 msgid "Last updated --:--"
@@ -3645,17 +3662,17 @@ msgstr "最後更新於 %s"
 #: pebble/apps/normal/system/weather/expanded_view.c:233
 msgctxt "SunsetCard"
 msgid "Sunset"
-msgstr ""
+msgstr "日落"
 
 #. / Label of the time the evening golden hour starts
 #: pebble/apps/normal/system/weather/expanded_view.c:237
 msgid "Golden hour"
-msgstr ""
+msgstr "金色時刻"
 
 #. / "Golden hour" abbreviated, for where the full label does not fit
 #: pebble/apps/normal/system/weather/expanded_view.c:239
 msgid "Golden hr"
-msgstr ""
+msgstr "金時"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:873
 #: pebble/apps/normal/system/weather/globe_view.c:3734
@@ -3678,7 +3695,7 @@ msgstr "氣象預報"
 #. centres itself in its band, so they stay equal for any temperature spread).
 #: pebble/apps/normal/system/weather/forecast_list.c:1565
 msgid "PRECIPITATION"
-msgstr "降水"
+msgstr "降水機率"
 
 #: pebble/apps/normal/system/weather/forecast_list.c:2184
 #, no-c-format
@@ -3710,129 +3727,129 @@ msgstr "在應用程式裡加入"
 
 #: pebble/apps/normal/system/weather/weather.c:110
 msgid "Clear"
-msgstr ""
+msgstr "晴朗"
 
 #: pebble/apps/normal/system/weather/weather.c:385
 msgid ""
 "No location information available. To see weather, add locations in your "
 "Pebble mobile app."
-msgstr "沒有地點資訊。在 Pebble 手機應用程式裡加入地點，然後就可以看到天氣。"
+msgstr "無法取得地點資訊。在 Pebble 手機應用程式裡加入地點，然後就可以看到天氣。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:434
 msgid "Snow likely."
-msgstr ""
+msgstr "可能會下雪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:436
 msgid "Sleet likely."
-msgstr ""
+msgstr "可能會下雨夾雪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:438
 msgid "Rain likely."
-msgstr ""
+msgstr "可能會下雨。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:446
 msgid "Chance of snow."
-msgstr ""
+msgstr "有機會下雪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:448
 msgid "Chance of sleet."
-msgstr ""
+msgstr "有機會下雨夾雪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:450
 msgid "Chance of rain."
-msgstr ""
+msgstr "有機會下雨。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:493
 msgid "Hail."
-msgstr ""
+msgstr "下冰雹。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:495
 msgid "Chance of storms."
-msgstr ""
+msgstr "有機會下暴風雨。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:497
 msgid "Heavy snow."
-msgstr ""
+msgstr "大雪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:499
 msgid "Heavy rain."
-msgstr ""
+msgstr "大雨。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:501
 msgid "Wintry mix."
-msgstr ""
+msgstr "雨雪混合。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:503
 msgid "Flood risk."
-msgstr ""
+msgstr "有淹水風險。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:505
 msgid "Strong winds."
-msgstr ""
+msgstr "強風。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:508
 msgid "Below freezing."
-msgstr ""
+msgstr "氣溫低於冰點。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:510
 msgid "Hard frost."
-msgstr ""
+msgstr "霜凍。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:513
 msgid "Feels freezing."
-msgstr ""
+msgstr "體感寒冷。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:513
 msgid "Feels below freezing."
-msgstr ""
+msgstr "體感溫度低於冰點。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:515
 msgid "Heatwave."
-msgstr ""
+msgstr "熱浪。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:517
 msgid "Very high UV."
-msgstr ""
+msgstr "紫外線非常強烈。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:519
 msgid "High UV."
-msgstr ""
+msgstr "紫外線強烈。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:522
 msgid "Poor visibility."
-msgstr ""
+msgstr "能見度差。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:524
 msgid "High humidity."
-msgstr ""
+msgstr "高濕度。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:530
 msgid "Windy."
-msgstr ""
+msgstr "有風。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:539
 msgid "Clear skies."
-msgstr ""
+msgstr "晴空。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:541
 msgid "Light winds."
-msgstr ""
+msgstr "微風。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:544
 msgid "Calm breeze."
-msgstr ""
+msgstr "無風。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:547
 msgid "Fair conditions."
-msgstr ""
+msgstr "天氣晴朗。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:549
 msgid "Mild conditions."
-msgstr ""
+msgstr "天氣舒適。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:551
 msgid "All clear."
-msgstr ""
+msgstr "萬里無雲。"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:561
 msgid "N"
@@ -3872,11 +3889,11 @@ msgstr "mph"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:578
 msgid "m/s"
-msgstr ""
+msgstr "m/s"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:582
 msgid "kt"
-msgstr ""
+msgstr "kt"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:586
 msgid "km/h"
@@ -3886,37 +3903,37 @@ msgstr "km/h"
 #: pebble/apps/normal/system/weather/weather_app_layout.c:607
 #, c-format
 msgid "%s %d%s."
-msgstr ""
+msgstr "%s風，風速 %d%s。"
 
 #. / Wind: direction, speed, unit ("Winds SW 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:610
 #, c-format
 msgid "Winds %s %d%s."
-msgstr ""
+msgstr "吹%s風，風速 %d%s。"
 
 #. / Wind after a warning about wind, no direction: speed, unit ("Light winds. 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:617
 #, c-format
 msgid "%d%s."
-msgstr ""
+msgstr "風速 %d%s。"
 
 #. / Wind, no direction: speed, unit ("Winds 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:620
 #, c-format
 msgid "Winds %d%s."
-msgstr ""
+msgstr "風速 %d%s。"
 
 #. / Chance of precipitation, abbreviated. It ends the description, so no full stop.
 #: pebble/apps/normal/system/weather/weather_app_layout.c:646
 #, c-format
 msgid "Precip. %d%%"
-msgstr ""
+msgstr "降水 %d%%"
 
 #. / Chance of precipitation. It ends the description, so no full stop.
 #: pebble/apps/normal/system/weather/weather_app_layout.c:649
 #, c-format
 msgid "Precipitation %d%%"
-msgstr ""
+msgstr "降水機率 %d%%"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:708
 #, c-format
@@ -3953,149 +3970,149 @@ msgstr "紫外線指數"
 #. / Zone 1 HR Label
 #: pebble/apps/normal/system/workout/active.c:98
 msgid "FAT BURN"
-msgstr ""
+msgstr "燃脂"
 
 #. / Zone 2 HR Label
 #: pebble/apps/normal/system/workout/active.c:101
 msgid "ENDURANCE"
-msgstr ""
+msgstr "耐久"
 
 #. / Zone 3 HR Label
 #: pebble/apps/normal/system/workout/active.c:104
 msgid "PERFORMANCE"
-msgstr ""
+msgstr "極限"
 
 #. / Default/Zone 0 HR Label
 #: pebble/apps/normal/system/workout/active.c:107
 msgid "HEART RATE"
-msgstr ""
+msgstr "心率"
 
 #: pebble/apps/normal/system/workout/active.c:542
 msgid "COMPLETE"
-msgstr ""
+msgstr "完成"
 
 #: pebble/apps/normal/system/workout/active.c:545
 msgid "END WORKOUT?"
-msgstr ""
+msgstr "結束運動？"
 
 #: pebble/apps/normal/system/workout/active.c:549
 msgid "PAUSED"
-msgstr ""
+msgstr "已暫停"
 
 #: pebble/apps/normal/system/workout/active.c:603
 msgid "AVG"
-msgstr ""
+msgstr "平均"
 
 #: pebble/apps/normal/system/workout/active.c:606
 #: pebble/apps/normal/system/workout/active.c:758
 #, c-format
 msgid "Z%d"
-msgstr ""
+msgstr "區間%d"
 
 #: pebble/apps/normal/system/workout/active.c:662
 #: pebble/apps/normal/system/workout/active.c:708
 #: pebble/apps/normal/system/workout/active.c:953
 msgid "TOTAL TIME"
-msgstr ""
+msgstr "總時間"
 
 #: pebble/apps/normal/system/workout/active.c:662
 #: pebble/apps/normal/system/workout/active.c:708
 msgid "TIMER"
-msgstr ""
+msgstr "計時器"
 
 #: pebble/apps/normal/system/workout/active.c:669
 msgid "DIST MI"
-msgstr ""
+msgstr "距離英哩"
 
 #: pebble/apps/normal/system/workout/active.c:670
 msgid "DIST KM"
-msgstr ""
+msgstr "距離公里"
 
 #: pebble/apps/normal/system/workout/active.c:671
 #: pebble/apps/normal/system/workout/active.c:704
 msgid "PACE /MI"
-msgstr ""
+msgstr "配速每英哩"
 
 #: pebble/apps/normal/system/workout/active.c:672
 #: pebble/apps/normal/system/workout/active.c:705
 msgid "PACE /KM"
-msgstr ""
+msgstr "配速每公里"
 
 #: pebble/apps/normal/system/workout/active.c:674
 #: pebble/apps/normal/system/workout/active.c:692
 #: pebble/apps/normal/system/workout/active.c:717
 msgid "STEPS"
-msgstr ""
+msgstr "步數"
 
 #: pebble/apps/normal/system/workout/active.c:676
 #: pebble/apps/normal/system/workout/active.c:693
 #: pebble/apps/normal/system/workout/active.c:718
 #: pebble/apps/normal/system/workout/active.c:955
 msgid "KCAL"
-msgstr ""
+msgstr "大卡"
 
 #: pebble/apps/normal/system/workout/active.c:691
 #: pebble/apps/normal/system/workout/active.c:716
 msgid "CADENCE"
-msgstr ""
+msgstr "步頻"
 
 #: pebble/apps/normal/system/workout/active.c:702
 msgid "SPEED MPH"
-msgstr ""
+msgstr "速度 MPH"
 
 #: pebble/apps/normal/system/workout/active.c:703
 msgid "SPEED KM/H"
-msgstr ""
+msgstr "速度 KM/H"
 
 #: pebble/apps/normal/system/workout/active.c:711
 #: pebble/apps/normal/system/workout/active.c:914
 #: pebble/apps/normal/system/workout/active.c:954
 msgid "AVG BPM"
-msgstr ""
+msgstr "平均 BPM"
 
 #: pebble/apps/normal/system/workout/active.c:735
 msgid "TIME IN ZONE"
-msgstr ""
+msgstr "各區間時間"
 
 #: pebble/apps/normal/system/workout/active.c:883
 msgid "LAST MINUTE"
-msgstr ""
+msgstr "最近一分鐘"
 
 #: pebble/apps/normal/system/workout/active.c:886
 msgid "WAITING FOR HR"
-msgstr ""
+msgstr "等待心率資訊"
 
 #: pebble/apps/normal/system/workout/active.c:911
 #, c-format
 msgid "ZONE %d"
-msgstr ""
+msgstr "區間 %d"
 
 #: pebble/apps/normal/system/workout/active.c:914
 msgid "MEASURING"
-msgstr ""
+msgstr "正在測量"
 
 #: pebble/apps/normal/system/workout/countdown.c:87
 #: pebble/apps/normal/system/workout/summary.c:62
 msgid "WORKOUT"
-msgstr ""
+msgstr "運動"
 
 #: pebble/apps/normal/system/workout/countdown.c:109
 msgid "GO!"
-msgstr ""
+msgstr "開始！"
 
 #: pebble/apps/normal/system/workout/utils.c:20
 msgid ""
 "Still sweating? Your workout is active and will be ended soon. Open the "
 "workout to keep it going."
-msgstr ""
+msgstr "還在流汗嗎？運動仍在進行中，即將自動結束。開啟運動畫面即可繼續記錄。"
 
 #: pebble/apps/normal/system/workout/utils.c:36
 msgid "End Workout"
-msgstr ""
+msgstr "結束運動"
 
 #: pebble/apps/normal/system/workout/utils.c:42
 msgid "Open Workout"
-msgstr ""
+msgstr "開啟運動"
 
 #. / Workout automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:119
@@ -4103,6 +4120,8 @@ msgid ""
 "Workout\n"
 "Detected"
 msgstr ""
+"偵測到\n"
+"健身"
 
 #. / Walk automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:122
@@ -4110,6 +4129,8 @@ msgid ""
 "Walk\n"
 "Detected"
 msgstr ""
+"偵測到\n"
+"走路"
 
 #. / Run automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:125
@@ -4117,12 +4138,16 @@ msgid ""
 "Run\n"
 "Detected"
 msgstr ""
+"偵測到\n"
+"跑步"
 
 #: pebble/apps/normal/system/workout/workout.c:169
 msgid ""
 "Workout\n"
 "Ended"
 msgstr ""
+"運動\n"
+"已結束"
 
 #: pebble/apps/normal/system/workout/workout.c:195
 msgid "Workout requires the time to be synced. Please connect your phone."
@@ -4147,13 +4172,13 @@ msgstr ""
 #: pebble/apps/normal/watch/kickstart/kickstart.c:369
 #, c-format
 msgid "%d BPM"
-msgstr ""
+msgstr "%d BPM"
 
 #. / Step count greater than 1000 with a thousands separator
 #: pebble/apps/normal/watch/kickstart/kickstart.c:479
 #, c-format
 msgid "%d,%03d"
-msgstr ""
+msgstr "%d,%03d"
 
 #: pebble/include/pebble/services/vibes/vibes.def:4
 msgctxt "NotifVibe"
@@ -4229,170 +4254,3 @@ msgstr ""
 #: pebble/tests/unit/services/test_language_pack.c:193
 msgid "abcd"
 msgstr ""
-
-#~ msgid ": "
-#~ msgstr "："
-
-#, c-format
-#~ msgid "%a: "
-#~ msgstr "%a："
-
-#, fuzzy
-#~ msgid "SMTWTFS"
-#~ msgstr "日一二三四五六"
-
-#~ msgid "Send Text"
-#~ msgstr "傳送文字"
-
-#~ msgid "Sharing Heart Rate ❤"
-#~ msgstr "正在分享心率資訊 ❤"
-
-#~ msgid "Stop Sharing Heart Rate"
-#~ msgstr "停止分享心率"
-
-#~ msgid "SpO2 Test"
-#~ msgstr "血氧感測器測試"
-
-#~ msgid ""
-#~ "Airplane\n"
-#~ "Mode On"
-#~ msgstr ""
-#~ "飛航模式\n"
-#~ "開啟"
-
-#~ msgid ""
-#~ "Airplane\n"
-#~ "Mode Off"
-#~ msgstr ""
-#~ "飛航模式\n"
-#~ "關閉"
-
-#~ msgid "Sunset --:--"
-#~ msgstr "日落 --:--"
-
-#, c-format
-#~ msgid "Sunset %s"
-#~ msgstr "日落 %s"
-
-#~ msgid "PRECIPITATION: --"
-#~ msgstr "降水：--"
-
-#, c-format
-#~ msgid "PRECIPITATION: %d%%"
-#~ msgstr "降水：%d%%"
-
-#~ msgid "CURRENT UV"
-#~ msgstr "目前紫外線"
-
-#, c-format
-#~ msgid "RAIN %d%%"
-#~ msgstr "降雨率 %d%%"
-
-#~ msgid "RAIN --"
-#~ msgstr "降雨率 --"
-
-#~ msgid "UV"
-#~ msgstr "紫外線"
-
-#~ msgid "RAIN"
-#~ msgstr "降雨"
-
-#~ msgid "Snow likely"
-#~ msgstr "可能會下雪"
-
-#~ msgid "Sleet likely"
-#~ msgstr "可能會下雨夾雪"
-
-#~ msgid "Rain likely"
-#~ msgstr "可能會下雨"
-
-#~ msgid "Chance of snow"
-#~ msgstr "有機會下雪"
-
-#~ msgid "Chance of sleet"
-#~ msgstr "有機會下雨夾雪"
-
-#~ msgid "Chance of rain"
-#~ msgstr "有機會下雨"
-
-#~ msgid "Hail"
-#~ msgstr "冰雹"
-
-#~ msgid "Chance of storms"
-#~ msgstr "有機會下暴風雨"
-
-#~ msgid "Heavy snow"
-#~ msgstr "大雪"
-
-#~ msgid "Heavy rain"
-#~ msgstr "大雨"
-
-#~ msgid "Wintry mix"
-#~ msgstr "雨雪混合"
-
-#~ msgid "Flood risk"
-#~ msgstr "淹水風險"
-
-#~ msgid "Strong winds"
-#~ msgstr "強風"
-
-#~ msgid "Below freezing"
-#~ msgstr "氣溫低於冰點"
-
-#~ msgid "Hard frost"
-#~ msgstr "霜凍"
-
-#~ msgid "Feels below freezing"
-#~ msgstr "體感氣溫低於冰點"
-
-#~ msgid "Heatwave"
-#~ msgstr "熱浪"
-
-#~ msgid "Very high UV"
-#~ msgstr "非常強烈紫外線"
-
-#~ msgid "High UV"
-#~ msgstr "強烈紫外線"
-
-#~ msgid "Poor visibility"
-#~ msgstr "能見度差"
-
-#~ msgid "High humidity"
-#~ msgstr "高濕度"
-
-#~ msgid "Windy"
-#~ msgstr "有風"
-
-#~ msgid "Clear skies"
-#~ msgstr "晴空"
-
-#~ msgid "Light winds"
-#~ msgstr "微風"
-
-#~ msgid "Calm breeze"
-#~ msgstr "無風"
-
-#~ msgid "Fair conditions"
-#~ msgstr "晴朗"
-
-#~ msgid "Mild conditions"
-#~ msgstr "舒適"
-
-#~ msgid "All clear"
-#~ msgstr "萬里無雲"
-
-#, c-format
-#~ msgid "%s at %d%s."
-#~ msgstr "%s風，風速 %d%s。"
-
-#, c-format
-#~ msgid "Winds %s at %d%s."
-#~ msgstr "吹%s風，風速 %d%s。"
-
-#, c-format
-#~ msgid "At %d%s."
-#~ msgstr "風速 %d%s。"
-
-#, c-format
-#~ msgid "Winds at %d%s."
-#~ msgstr "風速 %d%s。"
